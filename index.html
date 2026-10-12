@@ -36,7 +36,7 @@
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{margin:0;font-family:var(--font-body);color:#EDEDEF;background:var(--color-black);line-height:1.6;font-size:16px;}
+  body{margin:0;font-family:var(--font-body);color:#EDEDEF;background:var(--color-black);line-height:1.65;font-size:16px;}
   img{max-width:100%;height:auto;display:block;}
   a{color:inherit;}
   .wrap{max-width:var(--content-width);margin:0 auto;padding:0 28px;}
@@ -207,6 +207,37 @@
     .service-row{flex-direction:column;align-items:flex-start;gap:8px;}
   }
   @media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+  /* v11 hero, spacing, sidecard */
+  .hero.has-hero{padding:76px 0 68px;isolation:isolate;}
+  .hero.has-hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;border:0;}
+  .hero.has-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,12,0.80) 0%,rgba(10,10,12,0.88) 100%);}
+  .hero.has-hero h1,.hero.has-hero .tag{position:relative;}
+  .hero.has-hero .lede,.hero.has-hero .blog-byline{color:#E4E6EA;}
+  .pagehead{position:relative;}
+  body{line-height:1.65;}
+  main p + p{margin-top:14px;}
+  main h1,main h2,main h3{margin-bottom:14px;}
+  .section-head h2{margin-bottom:0;}
+  .sec{padding:0;}
+  .sec .twocol{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;align-items:start;padding-top:50px;padding-bottom:40px;}
+  .twocol > article{min-width:0;}
+  .sidecard{position:sticky;top:96px;align-self:start;background:var(--color-panel);border:1px solid var(--color-border);border-top:4px solid var(--color-cobalt);padding:26px 24px;}
+  .sidecard-kicker{display:block;font-size:0.78rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#6fe08a;margin-bottom:10px;}
+  .sidecard h3{font-size:1.3rem;color:#fff;line-height:1.2;}
+  .sidecard p{font-size:0.95rem;color:#C7C9CE;margin:0 0 16px;}
+  .sidecard .btn{display:block;text-align:center;}
+  .sidecard-list{list-style:none;margin:18px 0 0;padding:0;}
+  .sidecard-list li{font-size:0.9rem;color:#EDEDEF;padding:8px 0 8px 26px;position:relative;border-top:1px solid var(--color-border);}
+  .sidecard-list li:before{content:"\2713";position:absolute;left:2px;color:#6fe08a;font-weight:800;}
+  .sidecard-link{display:block;margin-top:16px;font-size:0.92rem;font-weight:700;color:var(--color-cobalt-light);text-decoration:none;}
+  .sidecard-link:hover{text-decoration:underline;}
+  @media (max-width:900px){
+    .sec .twocol{grid-template-columns:1fr;gap:32px;}
+    .sidecard{position:static;}
+  }
+  /* v11 wrap */
+  main li,main p,.footer-grid li{overflow-wrap:anywhere;}
 </style>
 
 <script type="application/ld+json">{
@@ -466,7 +497,8 @@
 
 <main id="main-content">
 
-<section class="hero">
+<section class="hero pagehead has-hero">
+  <img class="hero-bg" src="/assets/images/homepage-hero.webp" alt="Plumbing technician in work gloves connecting copper fittings on a residential water heater" width="1600" height="900" fetchpriority="high" decoding="async">
   <div class="wrap">
     <span class="tag">Pompano Beach, FL &middot; 24/7 Emergency Dispatch</span>
     <h1>24/7 Emergency Plumber in Pompano Beach, FL</h1>
@@ -481,24 +513,7 @@
       <div><strong>Cost Confirmed</strong>Before Repair Starts</div>
     </div>
   </div>
-  <svg class="skyline" viewBox="0 0 1200 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <rect x="0" y="70" width="60" height="90" fill="#151519"/><rect x="70" y="40" width="40" height="120" fill="#151519"/>
-    <rect x="120" y="90" width="70" height="70" fill="#151519"/><rect x="200" y="20" width="50" height="140" fill="#151519"/>
-    <rect x="260" y="60" width="90" height="100" fill="#151519"/><rect x="360" y="30" width="45" height="130" fill="#151519"/>
-    <rect x="420" y="80" width="60" height="80" fill="#151519"/><rect x="490" y="10" width="55" height="150" fill="#151519"/>
-    <rect x="560" y="55" width="80" height="105" fill="#151519"/><rect x="650" y="35" width="40" height="125" fill="#151519"/>
-    <rect x="700" y="75" width="65" height="85" fill="#151519"/><rect x="775" y="15" width="50" height="145" fill="#151519"/>
-    <rect x="835" y="65" width="90" height="95" fill="#151519"/><rect x="935" y="40" width="45" height="120" fill="#151519"/>
-    <rect x="990" y="85" width="70" height="75" fill="#151519"/><rect x="1070" y="25" width="55" height="135" fill="#151519"/>
-    <rect x="1135" y="70" width="65" height="90" fill="#151519"/>
-  </svg>
-</section>
-
-<section class="hero-photo-band">
-  <div class="wrap">
-    <img src="/assets/images/homepage-hero.webp" alt="Plumbing technician in work gloves connecting copper fittings on a residential water heater" width="1600" height="900" class="hero-photo" loading="eager" fetchpriority="high">
-  </div>
-</section>
+  </section>
 
 <section class="section" id="services">
   <div class="wrap">
@@ -542,6 +557,15 @@
       <p>If a Pompano Beach home was built before 1980 and the water bill has climbed with no visible leak anywhere, that is the exact profile where leak detection makes sense before a hairline crack turns into a slab break. Salt-air exposure this close to the coast speeds the same corrosion along exposed supply lines, valves, and outdoor fixtures, so it is worth checking those too.</p>
       <p>That older housing stock is concentrated in neighborhoods like Pompano Beach Highlands, Palm Aire, Cypress Bend, and the streets around Old Pompano near the Hillsboro Inlet Lighthouse, several of which date to the decades before Tradewinds Park and Pompano Beach Airpark anchored the city's more recently developed west side. A technician dispatched to one of these older blocks is generally expecting original slab plumbing before ever seeing the address.</p>
     </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><span class="tag">Most Common Calls</span><h2>What people call us about most in Pompano Beach</h2></div>
+    <p>Across the calls our dispatch line handles, the most frequent reasons are hidden leaks and a water meter that keeps running, followed by leaking water heaters, clogged drains and faucet or valve repairs. Sewer line problems, slab leaks and toilet repairs round out the top of the list.</p>
+    <p>If you are on one of those, these pages explain the job: <a href="/services/leak-detection/">emergency leak detection</a>, <a href="/services/water-heater-repair/">water heater repair</a>, <a href="/services/drain-cleaning-unclogging/">drain cleaning</a>, <a href="/services/faucet-sink-repair/">faucet and valve repair</a>, <a href="/services/sewer-line-repair/">sewer line repair</a>, <a href="/services/slab-leak-detection-repair/">slab leak repair</a> and <a href="/services/toilet-repair-installation/">toilet repair</a>.</p>
+    <p>Water softener and filtration questions, tankless flushing, garbage disposals, irrigation leaks, backflow testing and low water pressure also come up regularly. Tell the dispatcher what you are seeing and the nearest available technician is sent.</p>
   </div>
 </section>
 

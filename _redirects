@@ -1,2 +1,36 @@
 # Cloudflare Pages resolves clean URLs and slug/index.html natively.
 # No redirect rules needed at this stage of the build.
+
+# v11 blog slug renames (city added)
+/blog/are-water-softeners-worth-it-florida/ /blog/are-water-softeners-worth-it-pompano-beach/ 301
+/blog/are-water-softeners-worth-it-florida /blog/are-water-softeners-worth-it-pompano-beach/ 301
+/blog/cast-iron-vs-pex-pipes/ /blog/cast-iron-vs-pex-pipes-pompano-beach/ 301
+/blog/cast-iron-vs-pex-pipes /blog/cast-iron-vs-pex-pipes-pompano-beach/ 301
+/blog/commercial-kitchen-plumbing-inspection-prep/ /blog/commercial-kitchen-plumbing-inspection-pompano-beach/ 301
+/blog/commercial-kitchen-plumbing-inspection-prep /blog/commercial-kitchen-plumbing-inspection-pompano-beach/ 301
+/blog/faucet-keeps-dripping/ /blog/faucet-keeps-dripping-pompano-beach/ 301
+/blog/faucet-keeps-dripping /blog/faucet-keeps-dripping-pompano-beach/ 301
+/blog/garbage-disposal-wont-turn-on/ /blog/garbage-disposal-wont-turn-on-pompano-beach/ 301
+/blog/garbage-disposal-wont-turn-on /blog/garbage-disposal-wont-turn-on-pompano-beach/ 301
+/blog/how-to-tell-galvanized-pipes/ /blog/how-to-tell-galvanized-pipes-pompano-beach/ 301
+/blog/how-to-tell-galvanized-pipes /blog/how-to-tell-galvanized-pipes-pompano-beach/ 301
+/blog/hurricane-season-plumbing-checklist/ /blog/hurricane-season-plumbing-checklist-pompano-beach/ 301
+/blog/hurricane-season-plumbing-checklist /blog/hurricane-season-plumbing-checklist-pompano-beach/ 301
+/blog/hydro-jetting-vs-snaking/ /blog/hydro-jetting-vs-snaking-pompano-beach/ 301
+/blog/hydro-jetting-vs-snaking /blog/hydro-jetting-vs-snaking-pompano-beach/ 301
+/blog/salt-air-plumbing-corrosion/ /blog/salt-air-plumbing-corrosion-pompano-beach/ 301
+/blog/salt-air-plumbing-corrosion /blog/salt-air-plumbing-corrosion-pompano-beach/ 301
+/blog/septic-vs-sewer-broward/ /blog/septic-vs-sewer-pompano-beach-broward/ 301
+/blog/septic-vs-sewer-broward /blog/septic-vs-sewer-pompano-beach-broward/ 301
+/blog/sewer-line-backups-older-homes/ /blog/sewer-line-backups-older-homes-pompano-beach/ 301
+/blog/sewer-line-backups-older-homes /blog/sewer-line-backups-older-homes-pompano-beach/ 301
+/blog/signs-of-a-slab-leak/ /blog/signs-of-a-slab-leak-pompano-beach/ 301
+/blog/signs-of-a-slab-leak /blog/signs-of-a-slab-leak-pompano-beach/ 301
+/blog/tankless-vs-tank-water-heater-florida/ /blog/tankless-vs-tank-water-heater-pompano-beach/ 301
+/blog/tankless-vs-tank-water-heater-florida /blog/tankless-vs-tank-water-heater-pompano-beach/ 301
+/blog/toilet-wont-stop-running/ /blog/toilet-wont-stop-running-pompano-beach/ 301
+/blog/toilet-wont-stop-running /blog/toilet-wont-stop-running-pompano-beach/ 301
+/blog/water-heater-lifespan-florida/ /blog/water-heater-lifespan-pompano-beach/ 301
+/blog/water-heater-lifespan-florida /blog/water-heater-lifespan-pompano-beach/ 301
+/blog/why-is-my-water-bill-so-high/ /blog/why-is-my-water-bill-so-high-pompano-beach/ 301
+/blog/why-is-my-water-bill-so-high /blog/why-is-my-water-bill-so-high-pompano-beach/ 301

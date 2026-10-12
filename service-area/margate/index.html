@@ -36,7 +36,7 @@
   }
   *{box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{margin:0;font-family:var(--font-body);color:#EDEDEF;background:var(--color-black);line-height:1.6;font-size:16px;}
+  body{margin:0;font-family:var(--font-body);color:#EDEDEF;background:var(--color-black);line-height:1.65;font-size:16px;}
   img{max-width:100%;height:auto;display:block;}
   a{color:inherit;}
   .wrap{max-width:var(--content-width);margin:0 auto;padding:0 28px;}
@@ -207,6 +207,37 @@
     .service-row{flex-direction:column;align-items:flex-start;gap:8px;}
   }
   @media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+
+  /* v11 hero, spacing, sidecard */
+  .hero.has-hero{padding:76px 0 68px;isolation:isolate;}
+  .hero.has-hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;border:0;}
+  .hero.has-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,12,0.80) 0%,rgba(10,10,12,0.88) 100%);}
+  .hero.has-hero h1,.hero.has-hero .tag{position:relative;}
+  .hero.has-hero .lede,.hero.has-hero .blog-byline{color:#E4E6EA;}
+  .pagehead{position:relative;}
+  body{line-height:1.65;}
+  main p + p{margin-top:14px;}
+  main h1,main h2,main h3{margin-bottom:14px;}
+  .section-head h2{margin-bottom:0;}
+  .sec{padding:0;}
+  .sec .twocol{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:48px;align-items:start;padding-top:50px;padding-bottom:40px;}
+  .twocol > article{min-width:0;}
+  .sidecard{position:sticky;top:96px;align-self:start;background:var(--color-panel);border:1px solid var(--color-border);border-top:4px solid var(--color-cobalt);padding:26px 24px;}
+  .sidecard-kicker{display:block;font-size:0.78rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#6fe08a;margin-bottom:10px;}
+  .sidecard h3{font-size:1.3rem;color:#fff;line-height:1.2;}
+  .sidecard p{font-size:0.95rem;color:#C7C9CE;margin:0 0 16px;}
+  .sidecard .btn{display:block;text-align:center;}
+  .sidecard-list{list-style:none;margin:18px 0 0;padding:0;}
+  .sidecard-list li{font-size:0.9rem;color:#EDEDEF;padding:8px 0 8px 26px;position:relative;border-top:1px solid var(--color-border);}
+  .sidecard-list li:before{content:"\2713";position:absolute;left:2px;color:#6fe08a;font-weight:800;}
+  .sidecard-link{display:block;margin-top:16px;font-size:0.92rem;font-weight:700;color:var(--color-cobalt-light);text-decoration:none;}
+  .sidecard-link:hover{text-decoration:underline;}
+  @media (max-width:900px){
+    .sec .twocol{grid-template-columns:1fr;gap:32px;}
+    .sidecard{position:static;}
+  }
+  /* v11 wrap */
+  main li,main p,.footer-grid li{overflow-wrap:anywhere;}
 </style>
 
 <script type="application/ld+json">{
@@ -364,7 +395,9 @@
   </div>
 </section>
 
-<div class="wrap" style="padding-top:50px;">
+<section class="sec">
+<div class="wrap twocol">
+<article>
 
   <div class="section-head" style="margin-bottom:18px;"><h2>The plumbing issue we see most in Margate</h2></div>
   <p>1970s galvanized pipe reaching the end of its service life in the original single-family sections, plus older cast-iron drain lines under the 55-plus condo buildings. That's the single most common reason for a service call here, more than any other issue in this part of the network.</p><p>The reason traces back to when most of Margate was built. Mostly built in the early-to-mid 1970s as an inland, family-oriented suburb. Large 55-plus communities like Wynmoor add a big share of older residents in condos and villas from that same era.</p>
@@ -375,14 +408,25 @@
   <div style="height:8px;"></div>
 
   <div class="section-head" style="margin-bottom:18px;"><h2>ZIP codes we cover near Margate</h2></div>
-  <p>Margate coverage includes ZIP codes 33063 and 33068. Both fall inside the same concentrated early-1970s construction window, so the pipe-age pattern holds fairly consistently across the whole city rather than varying block by block.</p><p><a href="/services/repiping-whole-home-pipe-replacement/">Repiping</a> and drain cleaning are the two calls that come up most from these ZIP codes, largely because of how much single-family housing here still has its original galvanized supply lines untouched since the original build. Paradise Gardens and Margate Gardens are two of the older single-family sections where this shows up most consistently, though it isn't limited to just those two. Newer additions to the housing stock are the exception rather than the rule in this particular part of Margate.</p>
+  <p>Margate coverage includes ZIP codes 33063 and 33068. Both fall inside the same concentrated early-1970s construction window, so the pipe-age pattern holds fairly consistently across the whole city rather than varying block by block.</p><p><a href="/services/repiping-whole-home-pipe-replacement/">Repiping</a> and drain cleaning are the two calls that come up most from these ZIP codes, largely because of how much single-family housing here still has its original galvanized supply lines untouched since the original build.</p><p>Paradise Gardens and Margate Gardens are two of the older single-family sections where this shows up most consistently, though it isn't limited to just those two. Newer additions to the housing stock are the exception rather than the rule in this particular part of Margate.</p>
   <div style="height:8px;"></div>
 
   <div class="section-head" style="margin-bottom:18px;"><h2>What a technician expects before reaching a Margate address</h2></div>
-  <p>Because Margate's housing stock is unusually uniform in age compared to some of its neighbors, a technician dispatched here typically already has a working theory about pipe material before arrival, based on the address alone.</p><p>That changes somewhat for the Wynmoor community and other 55-plus sections, where condo plumbing and shared building lines behave differently than the single-family homes that make up most of the rest of the city. In a 55-plus building, a single water heater or drain issue can occasionally trace back to a shared line serving more than one unit, worth ruling out early rather than assuming it is isolated to one kitchen or bathroom. Single-family homes in sections like Coral Key and Margate Gardens do not have that added complication, so the diagnostic path there tends to be more straightforward from the start.</p>
+  <p>Because Margate's housing stock is unusually uniform in age compared to some of its neighbors, a technician dispatched here typically already has a working theory about pipe material before arrival, based on the address alone.</p><p>That changes somewhat for the Wynmoor community and other 55-plus sections, where condo plumbing and shared building lines behave differently than the single-family homes that make up most of the rest of the city.</p><p>In a 55-plus building, a single water heater or drain issue can occasionally trace back to a shared line serving more than one unit, worth ruling out early rather than assuming it is isolated to one kitchen or bathroom. Single-family homes in sections like Coral Key and Margate Gardens do not have that added complication, so the diagnostic path there tends to be more straightforward from the start.</p>
   
 
+</article>
+  <aside class="sidecard">
+    <span class="sidecard-kicker">24/7 Emergency Line Open</span>
+    <h3>Plumber needed in Margate</h3>
+    <p>A dispatcher answers any hour and sends the nearest available technician to Margate. The price is confirmed before work starts.</p>
+    <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
+    <ul class="sidecard-list"><li>Flat pricing confirmed up front</li><li>Licensed and insured network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+    <a class="sidecard-link" href="/services/repiping-whole-home-pipe-replacement/">Repiping &rarr;</a>
+  </aside>
 </div>
+</section>
+
 
 <section class="section">
   <div class="wrap">
