@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/general-plumbing-repair/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -382,6 +382,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -411,13 +430,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -439,6 +458,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · General Repair</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Emergency Plumbing Repair in Pompano Beach, FL | 24/7</h1>
+<p class="service-hero-intake">When you call, tell us which fixture or room is affected, and what happened just before the problem started.</p>
 <p class="lede">For the plumbing problem that doesn't fit neatly into one category, described over the phone and diagnosed on site.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -450,6 +470,23 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>Emergency plumbing repair: burst, cracked or leaking pipes</h2></div>
 <p>A burst or cracked pipe is the clearest emergency in plumbing. Shut off the main valve at the house, open a faucet low in the house to relieve pressure, and switch off power to any room where water is near outlets or appliances. Then call (954) 697-4920 and a technician is dispatched 24/7.</p><p>Once the water is off, the visit is about finding the failed section, cutting out the damaged pipe and replacing it with the right material for the connection. Copper, CPVC, PEX and galvanized pipe all join differently, which is why identifying the existing pipe matters.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumbing repair?</strong><p class="body-dispatch-text">Tell us which fixture or room is affected and when the problem started.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
+<h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
+<p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-e2" aria-labelledby="leadsmart-intake-e2-title">
+<h2 id="leadsmart-intake-e2-title">Water service line leaks and pressure changes</h2>
+<p>Call about a main water line leak, sudden loss of water pressure or no running water at any tap. Note whether the pressure is low or high at every fixture, and whether a noisy pipe bangs when a tap or appliance shuts off. Water hammer, a fixture fault and a service-line leak need different checks; mention wet ground near the meter if you see it.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-x0" aria-labelledby="leadsmart-intake-x0-title">
+<h2 id="leadsmart-intake-x0-title">Mobile-home plumbing and plumbing vent repair</h2>
+<p>For a mobile or manufactured home plumbing repair, mention whether the failed line is accessible underneath. For plumbing vent repair, describe which drains gurgle or smell and what was running. Vent repair is different from clearing a blockage or replacing a supply line.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>When to call general repair instead of a specific service page</h2></div>
 <p>Most plumbing problems fall clearly into a category, <a href="/services/leak-detection/">leak detection</a>, drain cleaning, a water heater issue, but some don't, or involve more than one thing at once. A renovation that's uncovered old, unlabeled plumbing, a strange noise somewhere in the walls with no obvious source, or a combination of small issues that add up to more than any one page covers are all reasons to just call and describe what's happening rather than guess which specific page applies.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/drain-trap-and-fittings-beneath-a-sink-f44512e16d32.webp" alt="Drain trap and fittings beneath a sink" width="800" height="600" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -476,7 +513,7 @@
 <h3>General Repair help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/leak-detection/">Leak detection →</a>
 </aside>
 </div>

@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/repiping-whole-home-pipe-replacement/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -342,6 +342,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -371,13 +390,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -399,6 +418,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Repiping</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Repiping &amp; Whole-Home Pipe Replacement in Pompano Beach, FL</h1>
+<p class="service-hero-intake">When you call about repiping, tell us which rooms are affected and whether leaks or low pressure keep coming back.</p>
 <p class="lede">For the cast-iron and galvanized supply lines common in Pompano Beach's mid-century homes, replaced with PEX or copper before a slab leak forces the issue.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -410,6 +430,18 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>Why cast-iron and galvanized pipe fails on its own schedule</h2></div>
 <p>Cast-iron drain and supply pipe corrodes from the inside, where it can't be seen, over roughly 40 to 50 years. Galvanized supply pipe follows a similar pattern but often fails sooner, closer to 30 to 50 years, as the zinc coating wears through and the steel underneath starts rusting from the inside out.</p><p>Pompano Beach's mid-century housing stock puts a meaningful share of homes right in that window now, concentrated in older neighborhoods like Pompano Beach Highlands, Palm Aire, and the streets around Old Pompano. The pipe doesn't announce itself failing. Water pressure drops gradually, the water bill creeps up with no visible leak, or rust-tinted water shows up at one fixture before others, and by the time there's a visible leak the pipe has usually been failing for a while already.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Wondering whether to repipe?</strong><p class="body-dispatch-text">Tell us what keeps failing and whether the issue affects one room or the whole house.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-l2" aria-labelledby="leadsmart-intake-l2-title">
+<h2 id="leadsmart-intake-l2-title">Pinhole leaks and repeated copper-pipe repairs</h2>
+<p>Tell the plumber whether this is the first pinhole leak or one of several repairs on the same piping. Note where the earlier leaks appeared and whether you have noticed corrosion or discolored water. An isolated joint repair and a plan for recurring failures require different checks.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-r0" aria-labelledby="leadsmart-intake-r0-title">
+<h2 id="leadsmart-intake-r0-title">Repiping, corroded pipes and supply manifolds</h2>
+<p>Ask about whole-house repiping or replacing part of a failing copper, PEX, galvanized or polybutylene system. Note visible corrosion, previous breaks and whether the work includes pipe insulation or a water manifold replacement. If the material may be lead near the meter or public connection, identify the service line first and check who owns that part.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>What a repiping actually involves</h2></div>
 <p>For a whole-home repipe, PEX is the more common choice now because it doesn't corrode and handles small ground shifts better than rigid copper, though copper is still the right call in some situations, particularly exposed runs. Either way, the job means opening a limited number of access points in walls or the slab, running new lines, and patching, not tearing out entire walls.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/red-and-blue-water-lines-routed-through-exposed-wall-1c380a427ff3.webp" alt="Red and blue water lines routed through exposed wall framing" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -438,7 +470,7 @@
 <h3>Repiping help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/general-plumbing-repair/">General plumbing repair →</a>
 </aside>
 </div>

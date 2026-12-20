@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/sewer-line-repair/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -374,6 +374,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -403,13 +422,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -431,6 +450,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Sewer Repair</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Emergency Sewer Line Repair in Pompano Beach, FL | 24/7</h1>
+<p class="service-hero-intake">When you call, tell us which fixtures back up and whether you already have a sewer camera report.</p>
 <p class="lede">Backups, breaks, and root-damaged lines fixed with the method the actual damage calls for, not a default dig-up.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -442,6 +462,28 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>Emergency sewer backup: what to do in the first minutes</h2></div>
 <p>Sewage coming up through floor drains, tubs or toilets is an emergency. Stop running water, do not flush, and keep people and pets away from the affected area. Call (954) 697-4920 and we dispatch 24/7 to clear the line and then find out why it backed up.</p><p>Clearing the line stops the immediate backup. A camera inspection afterward shows whether the cause was a one-time clog or a broken, offset or root-filled section that will back up again. That second step separates a lasting fix from a repeat call. See <a href="/services/sewer-camera-inspection/">sewer camera inspection</a> for how that works.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
+<h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
+<p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s3" aria-labelledby="leadsmart-intake-s3-title">
+<h2 id="leadsmart-intake-s3-title">Sewer cleanout repair or installation</h2>
+<p>Call about installing a new sewer cleanout, repairing a damaged one or replacing a broken cap. A usable cleanout gives access for clearing and camera work. Tell us if wastewater is coming through it; that can point to a blockage beyond the access opening.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-p1" aria-labelledby="leadsmart-intake-p1-title">
+<h2 id="leadsmart-intake-p1-title">Basement bathroom plumbing and backwater valves</h2>
+<p>Tell us whether the bathroom is below the sewer line and whether the job is a new connection, pump or drain issue, or a backwater valve. A backwater valve limits reverse flow on a drain; it is not a drinking-water backflow assembly. The existing drainage layout determines what needs inspection before installation.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>Signs of a sewer line problem worth acting on</h2></div>
 <p>Multiple drains backing up at once, a foul smell in the yard over the line's path, unusually green or soggy grass along one stretch of lawn, and gurgling from drains when the washing machine runs are all signs pointing at the main line rather than a single fixture. Any of these on their own is worth investigating. More than one together usually means the problem is active now.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/worker-beside-an-exposed-underground-sewer-pipe-62ec7db2f9e2.webp" alt="Worker beside an exposed underground sewer pipe" width="1040" height="585" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -464,7 +506,7 @@
 <h3>Sewer Repair help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/sewer-camera-inspection/">Sewer camera inspection →</a>
 </aside>
 </div>

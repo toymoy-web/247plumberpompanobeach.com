@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/trenchless-pipe-lining/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -374,6 +374,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -403,13 +422,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -431,6 +450,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Trenchless Repair</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Trenchless Pipe Lining in Pompano Beach, FL</h1>
+<p class="service-hero-intake">When you call, tell us what happens at the drains and whether you have sewer camera footage or a prior report.</p>
 <p class="lede">Repair a damaged sewer or drain line from the inside, without digging up the yard, driveway, or landscaping above it.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -442,6 +462,13 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>How trenchless lining works</h2></div>
 <p>A flexible liner coated in resin gets inserted into the damaged pipe through an existing access point, then inflated and cured in place, forming a new pipe within the old one. For a cracked, root-intruded, or offset clay or cast-iron line, this repairs the pipe's full length without digging a trench along its entire run.</p><p>It's not the right fix for every situation. A severely collapsed section, rather than a cracked or root-intruded one, sometimes still needs a traditional dig-up for that specific section, and a camera inspection is what determines which situation applies before any pricing gets discussed.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">When sewer lining and pipe bursting differ</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>Where trenchless makes the most sense in this area</h2></div>
 <p>This option comes up most for older sewer lines under mature landscaping, driveways, or pool decks, where a traditional dig-up would mean real, costly restoration afterward on top of the pipe repair itself. Given how much of this area's housing sits on lots developed decades ago, mature trees near the sewer line are common enough that root intrusion is a real, recurring reason this method gets requested.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/pipe-repair-equipment-set-up-beside-an-access-trench-5ea786de4352.webp" alt="Pipe repair equipment set up beside an access trench" width="1040" height="780" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -458,7 +485,7 @@
 <h3>Trenchless Repair help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/general-plumbing-repair/">General plumbing repair →</a>
 </aside>
 </div>

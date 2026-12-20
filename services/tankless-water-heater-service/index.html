@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/tankless-water-heater-service/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -342,6 +342,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -371,13 +390,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -399,6 +418,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Tankless Service</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Tankless Water Heater Service in Pompano Beach, FL</h1>
+<p class="service-hero-intake">When you call, tell us if you need an install, a flush or help with a unit that stopped working.</p>
 <p class="lede">Descaling, repair, and installation for tankless units, which need different maintenance than a tank ever did.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -410,6 +430,20 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>Why tankless units need descaling and a tank never did</h2></div>
 <p>A tank water heater sits full of water all the time, so mineral buildup settles to the bottom as sediment and gets flushed out occasionally. A tankless unit heats water on demand as it passes through a narrow heat exchanger, and that's exactly where mineral scale builds up over time in an area with moderately hard water like South Florida.</p><p>Left alone, scale buildup shows up as inconsistent water temperature, a drop in flow rate, or the unit's error code for a restricted line. Manufacturers generally recommend descaling every 12 to 18 months in this kind of water, more often than most homeowners expect coming from a tank system. Gas-fired units are vented to the same International Fuel Gas Code standard Florida applies to any gas appliance, which is why venting gets checked alongside the descaling schedule.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Calling about a tankless heater?</strong><p class="body-dispatch-text">Tell us if you need a flush, have an error code or are planning an installation.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-h1" aria-labelledby="leadsmart-intake-h1-title">
+<h2 id="leadsmart-intake-h1-title">Tankless installation, repair and flushing</h2>
+<p>For a tankless call, say whether this is a new installation, an error or loss of hot water, or a flush and descale. Have the fuel type and any display code ready. Note if only a distant tap is slow or the heater cuts out during use; those point to different checks.</p>
+<p>Rheem, Rinnai and Navien are examples of labels you might see. Give us the brand and the fuel type if you know them; the name alone does not decide which service fits.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-h3" aria-labelledby="leadsmart-intake-h3-title">
+<h2 id="leadsmart-intake-h3-title">Hot-water recirculation pumps</h2>
+<p>If a far bathroom takes longer than the kitchen to get hot water, report how long you wait and whether the system already has a recirculation pump. Adding, repairing and replacing a pump are different jobs. The heater and return-pipe layout determine which options fit.</p>
+<p>Grundfos and Taco are examples of hot-water recirculation pump brands. If a pump is already installed, mention the brand and where the pump sits when you call.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>What a descaling service actually involves</h2></div>
 <p>Descaling flushes a vinegar-based or manufacturer-approved solution through the heat exchanger in a closed loop, using the isolation valves installed with the unit, to dissolve mineral buildup without disassembling the unit itself. If those isolation valves weren't installed originally, adding them is usually the first step before descaling can even happen properly.</p><p>For a unit that's already showing error codes or inconsistent temperature, we diagnose whether it's scale, a failed component, or a gas or electrical supply issue before recommending a fix, since not every tankless problem is a descaling problem.</p>
 <div class="section-head" style="margin-bottom:18px;"><h2>Installation details that get missed on a first-time tankless install</h2></div>
@@ -428,7 +462,7 @@
 <h3>Tankless Service help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/general-plumbing-repair/">General plumbing repair →</a>
 </aside>
 </div>

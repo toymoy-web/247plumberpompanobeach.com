@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/commercial-plumbing/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -382,6 +382,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -411,13 +430,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -439,6 +458,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Commercial</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Commercial &amp; Emergency Plumbing in Pompano Beach, FL</h1>
+<p class="service-hero-intake">When you call, tell us which part of your business is affected and where the plumber can get access.</p>
 <p class="lede">Restaurants, retail, offices, and multi-unit buildings, scheduled around business hours whenever the job allows.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -450,6 +470,19 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>How commercial calls differ from residential ones</h2></div>
 <p>A commercial property usually has higher fixture counts, grease-heavy kitchen drains, backflow prevention devices that need periodic testing, and sometimes a property manager or multiple decision-makers involved before work can start. We ask about all of this upfront, since a restaurant kitchen line and a retail restroom are different jobs even when the underlying plumbing issue looks similar on paper.</p><p>Scheduling is the other real difference. A <a href="/services/grease-trap-cleaning/">grease trap cleaning</a> or drain jetting job at a restaurant works better before opening or after close than in the middle of lunch service, and we build the appointment around that whenever the job allows it.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Plumbing problem at a business?</strong><p class="body-dispatch-text">Share the type of space, what has stopped working and when someone can give access.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-c0" aria-labelledby="leadsmart-intake-c0-title">
+<h2 id="leadsmart-intake-c0-title">Commercial plumbing by building and job</h2>
+<p>Call about a restaurant, hotel, office building, retail store, warehouse or multifamily property. Tell us if the work is commercial drain cleaning, a toilet or floor drain repair, a water heater repair or a sewer line repair. Give the affected floor or unit and any access or business-hour limits.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-c2" aria-labelledby="leadsmart-intake-c2-title">
+<h2 id="leadsmart-intake-c2-title">Commercial backflow testing and repair</h2>
+<p>Say if the business received a test notice, needs a failed assembly repaired or has a newly installed device ready for inspection. Share the location, assembly type if known and the listed deadline. Testing, repair and local submission or inspection can have separate requirements.</p>
+<p>Zurn and FEBCO are examples of backflow assembly brands. Share the name if known and whether this is periodic testing, a failed test or a repair call. The label does not establish the testing or filing requirements.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>What we handle for commercial and multi-unit properties</h2></div>
 <p><a href="/services/grease-trap-cleaning/">Grease trap cleaning</a>, backflow testing, commercial drain and sewer line service, water heater service for larger commercial units, and general plumbing repair for offices and retail space all fall under this umbrella. For multi-unit residential buildings, we also handle shared-line issues that a single-unit call wouldn't cover, coordinating with building management when a shared stack is involved.</p>
 <div class="section-head" style="margin-bottom:18px;"><h2>Backflow prevention and permits</h2></div>
@@ -470,7 +503,7 @@
 <h3>Commercial help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/grease-trap-cleaning/">Grease trap cleaning →</a>
 </aside>
 </div>

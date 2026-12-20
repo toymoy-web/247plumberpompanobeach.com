@@ -9,7 +9,7 @@
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <meta content="#2451FF" name="theme-color"/>
 <link href="https://247plumberpompanobeach.com/services/sump-pump-installation-repair/" rel="canonical"/>
 <meta content="website" property="og:type"/>
@@ -374,6 +374,25 @@
  }
  ]
 }</script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="batch10-viewport-polish">@media(max-width:900px){button[data-b10-menu]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}button[data-b10-menu]:has(.b10-menu-lines){position:relative}button[data-b10-menu] .b10-menu-lines{display:block!important;inline-size:22px;block-size:2px;position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:currentColor;border-radius:2px;box-shadow:0 -7px 0 currentColor,0 7px 0 currentColor}button[data-b10-menu]:has(.b10-menu-lines)::before,button[data-b10-menu]:has(.b10-menu-lines)::after{content:none!important}[data-b10-close]{min-inline-size:44px;min-block-size:44px;box-sizing:border-box}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -403,13 +422,13 @@
 <div class="header-actions">
 <a class="header-phone" href="tel:+19546974920">(954) 697-4920</a>
 <a class="btn" href="tel:+19546974920">Request Service</a>
-<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle">☰</button>
+<button aria-expanded="false" aria-label="Open menu" class="menu-toggle" id="menuToggle" data-b10-menu aria-controls="mobDrawer">☰</button>
 </div>
 </div>
 </header>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <div aria-hidden="true" class="mob-drawer" id="mobDrawer">
-<button aria-label="Close menu" class="drawer-close" id="drawerClose">✕ Close</button>
+<button aria-label="Close menu" class="drawer-close" id="drawerClose" data-b10-close>✕ Close</button>
 <ul>
 <li><a href="/">Home</a></li>
 <li><a href="/plumbing-services/">All Services</a></li>
@@ -431,6 +450,7 @@
 <div class="wrap">
 <span class="tag">Pompano Beach, FL · Sump Pumps</span>
 <h1 style="font-size:clamp(2rem,5vw,3.6rem);">Emergency Sump Pump Repair &amp; Installation in Pompano Beach, FL</h1>
+<p class="service-hero-intake">When you call, tell us whether the sump pump won’t start, won’t stop, or needs replacing.</p>
 <p class="lede">Installed or fixed before the next heavy rain, not after water is already in the house.</p>
 <div class="hero-ctas">
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
@@ -442,6 +462,19 @@
 <article>
 <div class="section-head" style="margin-bottom:18px;"><h2>Why sump pumps matter more here during hurricane season</h2></div>
 <p>A property with a low-lying yard, a below-grade area, or a history of standing water after heavy rain relies on a working sump pump specifically during the heaviest part of Florida's wet season. A pump that's fine in a normal week can fail exactly when it's needed most, during a sustained heavy rain event, if it hasn't been checked beforehand.</p><p>A battery backup system matters more here than in a drier climate too, since the same storms that trigger heavy rain are also the ones most likely to cause a power outage, which is exactly when a pump that only runs on household power stops working.</p>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sump pit filling up?</strong><p class="body-dispatch-text">Say whether the pump runs, cycles nonstop or has stopped moving water.</p></div><a class="body-dispatch-call" href="tel:+19546974920">Call (954) 697-4920</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-p0" aria-labelledby="leadsmart-intake-p0-title">
+<h2 id="leadsmart-intake-p0-title">Sewage ejector repair, replacement or installation</h2>
+<p>Say if you need a sewage ejector pump repaired, replaced or installed in a sealed wastewater basin. A groundwater sump pump in an open pit is a different service. Report whether the affected pump is the primary or backup and whether water is rising now.</p>
+<p>Liberty Pumps and Zoeller are examples of sewage pump brands. Mention the brand if you know it. A sealed sewage basin below a bathroom is a different job from a groundwater sump.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
+<h2 id="leadsmart-intake-brand-title">Groundwater pump label</h2>
+<p>Zoeller and Wayne are examples of groundwater sump pump brands. If you can see the label without opening the pit or touching the equipment, tell the dispatcher which brand is installed and if there is a backup pump.</p>
+</section>
 <div class="section-head" style="margin-bottom:18px;"><h2>Common sump pump failures and what causes them</h2></div>
 <p>A pump that runs constantly without the water level actually dropping usually means a stuck check valve or a pump that's undersized for the actual water volume it's handling. A pump that doesn't run at all is often a failed float switch, which is a simpler and cheaper fix than replacing the whole unit. We diagnose which situation applies before recommending replacement.</p>
 <figure data-section-photo style="margin:20px 0 26px;max-width:min(100%,calc(100vw - 48px))"><img src="/images/section-photos/covered-sump-basin-with-discharge-pipes-in-a-basement-5ee6ab89464e.webp" alt="Covered sump basin with discharge pipes in a basement" width="1040" height="693" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px"/></figure>
@@ -462,7 +495,7 @@
 <h3>Sump Pumps help right now</h3>
 <p>A dispatcher answers any hour and sends the nearest available technician. The price is confirmed before work starts.</p>
 <a class="btn" href="tel:+19546974920">Call (954) 697-4920</a>
-<ul class="sidecard-list"><li>Network pros</li><li>Same-day service available</li><li>Serving Pompano Beach and Broward County</li></ul>
+<ul class="sidecard-list"><li>Network pros</li><li>Ask dispatch about availability</li><li>Serving Pompano Beach and Broward County</li></ul>
 <a class="sidecard-link" href="/services/general-plumbing-repair/">General plumbing repair →</a>
 </aside>
 </div>
